@@ -1,0 +1,30 @@
+2026-06-08 16:15:27,684 - INFO - ==================================================
+2026-06-08 16:15:27,684 - INFO - Job Started
+2026-06-08 16:15:27,695 - INFO - Config validated | seed=42, window=5, version=v1
+2026-06-08 16:15:27,719 - ERROR - Job failed
+Traceback (most recent call last):
+  File "c:\GULSHAN WORK PLACE\MACHINE LEARNING\PROJECT\mlops-task\run.py", line 131, in main
+    df = load_dataset(args.input)
+  File "c:\GULSHAN WORK PLACE\MACHINE LEARNING\PROJECT\mlops-task\run.py", line 85, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-08 16:15:46,390 - INFO - ==================================================
+2026-06-08 16:15:46,390 - INFO - Job Started
+2026-06-08 16:15:46,392 - INFO - Config validated | seed=42, window=5, version=v1
+2026-06-08 16:15:46,408 - ERROR - Job failed
+Traceback (most recent call last):
+  File "c:\GULSHAN WORK PLACE\MACHINE LEARNING\PROJECT\mlops-task\run.py", line 131, in main
+    df = load_dataset(args.input)
+  File "c:\GULSHAN WORK PLACE\MACHINE LEARNING\PROJECT\mlops-task\run.py", line 85, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-06-08 16:23:36,934 - INFO - ==================================================
+2026-06-08 16:23:36,934 - INFO - Job Started
+2026-06-08 16:23:36,935 - INFO - Config validated | seed=42, window=5, version=v1
+2026-06-08 16:23:36,951 - INFO - Rows loaded: 10000
+2026-06-08 16:23:36,951 - INFO - Computing rolling mean
+2026-06-08 16:23:36,961 - INFO - Generating signals
+2026-06-08 16:23:36,965 - INFO - Valid rows used for signal_rate: 9996
+2026-06-08 16:23:36,966 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 31, 'seed': 42, 'status': 'success'}
+2026-06-08 16:23:36,966 - INFO - Job completed successfully
+2026-06-08 16:23:36,966 - INFO - ==================================================
